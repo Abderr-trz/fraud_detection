@@ -1,0 +1,29 @@
+# Virtual environments
+venv/
+env/
+.venv/
+
+# Large binaries
+*.lib
+*.dll
+*.so
+site-packages/
+
+# Python cache
+*.pyc
+__pycache__/
+*.pyo
+*.pyd
+
+# Logs and temporary files
+logs/
+*.log
+
+# Large datasets (optional)
+*.csv
+*.pkl
+*.h5 
+
+# Data
+data/
+models/
