@@ -26,4 +26,4 @@ logs/
 
 # Data
 data/
-models/
+models/fraud_detection.db
